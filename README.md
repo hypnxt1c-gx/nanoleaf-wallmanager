@@ -29,4 +29,4 @@ The interface is in German.
 
 ## License
 
-No license yet. All rights reserved by the repository owner until one is added.
+[MIT](LICENSE)
